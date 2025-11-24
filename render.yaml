@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: windsurf-form
+    env: static
+    buildCommand: npm install
+    staticPublishPath: ./
+    envVars:
+      - key: NODE_VERSION
+        value: 18.x

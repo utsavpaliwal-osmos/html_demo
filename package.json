@@ -1,0 +1,15 @@
+{
+  "name": "windsurf-project",
+  "version": "1.0.0",
+  "description": "A simple HTML form with UTM parameter tracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
